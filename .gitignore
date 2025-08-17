@@ -1,0 +1,10 @@
+# Ignore folders with generated data or models
+saved_models/
+results/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
